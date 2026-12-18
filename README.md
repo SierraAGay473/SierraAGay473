@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm SierraAGay473
 
-<!--
-**SierraAGay473/SierraAGay473** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Code is poetry. iOS developer.
 
-Here are some ideas to get you started:
+> Hello world! I'm an embedded systems developer. Speaks Mandarin.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+JavaScript & Node.js, Swift & iOS, TypeScript & Node.js, Dart, TypeScript & React, Python & pandas.
+
+**What are you interested in?**
+Mostly testing and distributed systems.
+
+**What are you working on right now?**
+Building a local-first app; Learning Dart and Scala.
